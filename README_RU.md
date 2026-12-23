@@ -102,22 +102,8 @@
 
 Если плагин обнаружил ручные правки, экспортируйте сцену под другим именем и сравните проекты. Сохраните исходный файл `.wtme.json`.
 
-## 7. Сборка и тесты
 
-Откройте PowerShell в корне репозитория. Добавьте Python и Blender в PATH и подставьте свой путь к CDK. Первая команда Python создаёт установочный ZIP. Для проверки экспорта Blender использует временную папку.
-
-```powershell
-$cdk = "D:\SteamLibrary\steamapps\common\War Thunder\WarThunderCDK"
-python tests/release.py
-$zip = (Resolve-Path build/WT_Map_Exporter.zip).Path
-blender -b --factory-startup --python-exit-code 1 --python tests/regression.py -- $cdk $zip
-blender -b --factory-startup --python-exit-code 1 --python tests/demo.py
-blender -b --factory-startup --disable-autoexec tests/demo.blend --python-exit-code 1 --python tests/demo_export.py -- $cdk $zip
-```
-
-При успешной проверке появятся строки `REGRESSION PASS` и `DEMO PASS`. Чтобы попробовать экспорт вручную, откройте сгенерированный файл `tests/demo.blend`.
-
-## 8. Обратная связь
+## 7. Обратная связь
 
 [Создайте Issue](https://github.com/Grovymon/WT-Map-Exporter/issues), укажите версии Blender и CDK, выбранную команду и шаги для повторения ошибки. Приложите фрагмент журнала из раздела **Открыть журнал**. Скройте личные пути и прикладывайте только те материалы, которые разрешено публиковать.
 
