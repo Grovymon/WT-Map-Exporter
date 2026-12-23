@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="WT Map Exporter">
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="#192638"/>
+  <path fill="#0c1726" d="M25 159 128 107 231 159 128 219Z"/>
+  <path fill="#538e80" d="M25 136 128 188 128 204 25 152Z"/>
+  <path fill="#277070" d="M231 136 128 188 128 204 231 152Z"/>
+  <path fill="#9ed7ae" d="M25 136 128 84 231 136 128 188Z"/>
+  <path fill="#62b8a1" d="m25 136 57-29 40 33-44 23Zm122 43 23-38 61-5Z"/>
+  <path fill="none" stroke="#fcf1ce" stroke-width="13" d="M63 155 108 132Q127 122 148 132L192 156"/>
+  <path fill="#294a55" d="M67 149v-27h6v27Zm96 5v-36h7v36Z"/>
+  <path fill="#236463" d="m49 134 21-42 21 42Zm93 1 24-54 25 54Z"/>
+  <path fill="#378d79" d="m49 134 21-42v42Zm93 1 24-54v54Z"/>
+  <path fill="#f3d9a3" d="M85 88h38v42H85Z"/>
+  <path fill="#fff4d8" d="m85 85 19-17 19 17v12H85Z"/>
+  <path fill="#dd8445" d="m78 87 26-24 26 24-7 6-19-17-19 17Z"/>
+  <path fill="#30465b" d="M92 101h7v9h-7Zm17 0h7v9h-7Zm-10 15h10v14H99Z"/>
+  <path d="M130 105 190 45m-38 0h38v38" fill="none" stroke="#192638" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M130 105 190 45m-38 0h38v38" fill="none" stroke="#ff9c43" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

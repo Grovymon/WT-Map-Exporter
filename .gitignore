@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.blend1
+*.log
+build/
+tests/*.blend
+tests/*.png
+*.zip
+
+dabuild-dbg
+*.dcmd.err
