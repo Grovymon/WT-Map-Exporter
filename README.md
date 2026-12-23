@@ -102,22 +102,7 @@ Close the project in DaEditorX before using **Update Existing Map**. The update 
 
 If the update detects manual changes, export under a fresh name and compare the projects. Keep the original manifest.
 
-## 7. Building and testing
-
-From the repository root, run these commands in PowerShell with Python and Blender on PATH. Adjust the CDK path. The first Python command creates the installable ZIP. The Blender checks use a temporary export folder.
-
-```powershell
-$cdk = "D:\SteamLibrary\steamapps\common\War Thunder\WarThunderCDK"
-python tests/release.py
-$zip = (Resolve-Path build/WT_Map_Exporter.zip).Path
-blender -b --factory-startup --python-exit-code 1 --python tests/regression.py -- $cdk $zip
-blender -b --factory-startup --python-exit-code 1 --python tests/demo.py
-blender -b --factory-startup --disable-autoexec tests/demo.blend --python-exit-code 1 --python tests/demo_export.py -- $cdk $zip
-```
-
-Expect `REGRESSION PASS` and `DEMO PASS`. Open `tests/demo.blend` to try the workflow interactively.
-
-## 8. Feedback
+## 7. Feedback
 
 [Open an issue](https://github.com/Grovymon/WT-Map-Exporter/issues) with your Blender and CDK versions, the export action, reproduction steps and a relevant excerpt from **Open Logs**. Remove private paths and share only assets you have permission to publish.
 
